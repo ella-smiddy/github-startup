@@ -4,13 +4,13 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="theme-color" content="#4b152d">
-  <meta name="description" content="Off the Hanger — an outfit-planning app. A design case study by Ella Smiddy for DESN 374, covering research, prototypes, process, and reflection.">
-  <title>Off the Hanger — Design Case Study</title>
+  <meta name="description" content="Off the Hanger is an outfit-planning app. A design case study by Ella Smiddy for DESN 374, covering research, prototypes, process, and reflection.">
+  <title>Off the Hanger | Design Case Study</title>
   <link rel="stylesheet" href="style.css">
 </head>
-<body>
+<body id="top">
   <a class="skip-link" href="#main">Skip to content</a>
-  <header class="site-header" id="top">
+  <header class="site-header">
     <div class="shell header-inner">
       <a class="brand" href="#top" aria-label="Off the Hanger, back to top">OFF THE HANGER<span class="brand-dot">.</span></a>
       <nav aria-label="Page sections">
@@ -27,24 +27,28 @@
     <section class="hero">
       <div class="shell hero-grid">
         <div class="hero-copy">
-          <p class="kicker">DESN 374 · AI + Design Studio · 2026</p>
+          <p class="kicker">Created by Ella Smiddy · 2026</p>
           <h1>Off the<br><em>Hanger.</em></h1>
           <p class="hero-lede">A digital closet and outfit planner designed to make getting dressed feel simpler, faster, and more personal.</p>
-          <p class="hero-detail">A case study in designing for everyday decisions—without taking away personal style.</p>
+          <p class="hero-detail">A case study in designing for everyday decisions without taking away personal style.</p>
           <div class="hero-actions">
-            <a class="button button-light" href="#outcome">Explore the app concept <span aria-hidden="true">↗</span></a>
+            <a class="button button-light" href="https://ella-smiddy.github.io/off-the-hanger/">Launch the App <span aria-hidden="true">↗</span></a>
             <a class="text-link light-link" href="#process">See how it developed <span aria-hidden="true">↗</span></a>
           </div>
         </div>
-        <figure class="hero-image">
-          <img src="images/moodboard.webp" alt="Fashion-inspired visual moodboard featuring burgundy, orchid pink and pale green, with layered outfit imagery and expressive lettering." width="1650" height="1060">
-          <figcaption>Visual direction from my project moodboard</figcaption>
+        <figure class="hero-video">
+          <video src="media/off-the-hanger-demo.mp4" poster="media/off-the-hanger-poster.jpg" width="600" height="1128"
+            autoplay muted loop playsinline controls preload="metadata" aria-label="Off the Hanger app demonstration"
+            onerror="this.hidden = true; this.nextElementSibling.hidden = false">
+            <img src="media/off-the-hanger-poster.jpg" width="600" height="1128" alt="Off the Hanger’s Today screen showing the Rec Club outfit.">
+          </video>
+          <div hidden><img src="media/off-the-hanger-poster.jpg" width="600" height="1128" alt="Off the Hanger’s Today screen showing the Rec Club outfit."></div>
         </figure>
       </div>
       <div class="shell hero-meta" aria-label="Project details">
         <div><span>My role</span><strong>Research · UX · UI design</strong></div>
-        <div><span>Tools explored</span><strong>Milanote · Figma · AI tools</strong></div>
-        <div><span>Project type</span><strong>Interactive app prototype</strong></div>
+        <div><span>Tools explored</span><strong>Milanote · Figma · Codex</strong></div>
+        <div><span>Project type</span><strong>Interactive style app.</strong></div>
       </div>
     </section>
 
@@ -70,21 +74,21 @@
         </div>
         <div class="research-grid">
           <article class="research-card">
-            <div class="card-top"><span>Competitor research</span><span aria-hidden="true">↗</span></div>
+            <div class="card-top"><span>Competitor research</span></div>
             <h3>Acloset</h3>
             <p>Acloset documents a digital wardrobe, garment registration, styling suggestions, and day-by-day planning. These features helped me identify the basics an outfit app should support.</p>
             <p class="takeaway"><strong>Design takeaway</strong> Make wardrobe browsing and saved outfits feel connected, not like separate tasks.</p>
             <a href="https://www.acloset.app/" target="_blank" rel="noopener noreferrer">Visit the official source <span aria-hidden="true">↗</span></a>
           </article>
           <article class="research-card">
-            <div class="card-top"><span>Competitor research</span><span aria-hidden="true">↗</span></div>
+            <div class="card-top"><span>Competitor research</span></div>
             <h3>Whering</h3>
             <p>Whering’s help documentation explains how outfits can be scheduled in its Planner. I used that workflow to think about how many decisions a person makes between finding a look and adding it to a day.</p>
             <p class="takeaway"><strong>Design takeaway</strong> Bring scheduling into the main experience and reduce unnecessary backtracking.</p>
             <a href="https://whering.co.uk/faq/plan-outfit-in-planner" target="_blank" rel="noopener noreferrer">Read the planner guide <span aria-hidden="true">↗</span></a>
           </article>
           <article class="research-card">
-            <div class="card-top"><span>UX principle</span><span aria-hidden="true">↗</span></div>
+            <div class="card-top"><span>UX principle</span></div>
             <h3>Recognition over recall</h3>
             <p>Nielsen Norman Group explains why recognizing a visible option is generally easier than remembering one without a prompt.</p>
             <p class="takeaway"><strong>Design takeaway</strong> Use outfit thumbnails and visible clothing choices in the calendar and swap flow.</p>
@@ -94,7 +98,11 @@
         <div class="evidence-layout">
           <figure class="evidence-large">
             <a href="images/get-dressed-faster.webp" target="_blank" rel="noopener noreferrer"><img src="images/get-dressed-faster.webp" width="1448" height="1086" loading="lazy" alt="My comparison infographic summarizing Acloset research, design questions, and a proposed Today-to-Swap-to-Save flow."></a>
-            <figcaption><strong>Turning research into a direction.</strong> I organized competitor observations and mapped a simpler daily planning flow.</figcaption>
+            <figcaption><strong>Acloset helped me shape the daily flow.</strong> I organized competitor observations and mapped a simpler daily planning flow.</figcaption>
+          </figure>
+          <figure class="evidence-large">
+            <a href="images/whering-planner.svg" target="_blank" rel="noopener noreferrer"><img src="images/whering-planner.svg" width="1448" height="1086" loading="lazy" alt="Whering comparison infographic. Whering supports scheduling from its Planner and wardrobe. That workflow informed the visible Planner and calendar views in Off the Hanger."></a>
+            <figcaption><strong>Whering helped me refine scheduling.</strong> I put Planner in the main navigation and added day, week, and month views to make outfit plans easier to scan. <a href="https://whering.co.uk/faq/plan-outfit-in-planner" target="_blank" rel="noopener noreferrer">Whering’s Planner guide</a></figcaption>
           </figure>
           <div class="evidence-side">
             <figure>
@@ -134,9 +142,26 @@
         <div class="process-callout">
           <p class="eyebrow">My use of AI</p>
           <h3>A tool for testing ideas, not a replacement for design decisions.</h3>
-          <p>I used AI to help organize research, brainstorm interactions, and develop working prototypes with tools including Figma Make and Sigma. I evaluated the output, rejected copy or layout patterns that didn't fit, and continued making the decisions about hierarchy, style, and the user flow.</p>
+          <p>I used AI to help organize research, brainstorm interactions, and develop working prototypes in Figma Make. I evaluated the output, rejected copy or layout patterns that didn't fit, and continued making the decisions about hierarchy, style, and the user flow.</p>
         </div>
-        <figure class="process-visual"><img src="images/moodboard.webp" width="1650" height="1060" loading="lazy" alt="Visual direction moodboard with layered cutout outfits and burgundy, pink and pale green colors."><figcaption>The moodboard guided the visual choices as the interactions developed.</figcaption></figure>
+        <figure class="process-visual"><img src="images/moodboard-cleaned.png" width="1650" height="1060" loading="lazy" alt="Visual direction moodboard with layered cutout outfits and burgundy, pink and pale green colors."><figcaption>Here is the moodboard I created for the app's style inspo! :)</figcaption></figure>
+      </div>
+      <div class="decision-list">
+        <article class="decision">
+          <span class="decision-tag">Final build</span>
+          <div class="build-story">
+            <div>
+              <h3>From Figma to Codex.</h3>
+              <p>The first version of Off the Hanger already had an outfit of the day, a weekly view, a closet, and a way to swap an item. I’d also worked out a visual direction in Figma, with burgundy, pink, and cutout clothing photos.</p>
+              <p>When technical issues kept me from finishing the prototype in Figma, I had to start the build over in Codex. That was one of the hardest parts of the project. I’d already put a lot into the first version, and now I had to rebuild the screens and the interactions that connected them.</p>
+              <p>I kept the idea of opening the app to one outfit and changing a piece from there. In the finished app, Planner has day, week, and month views, and Live Swap lets me choose whether to change just today’s plan or update the saved look. Rebuilding those interactions gave me a version I could share on GitHub Pages and let people try for themselves.</p>
+            </div>
+            <figure class="build-preview">
+              <a href="images/figma-today.png" target="_blank" rel="noopener noreferrer"><img src="images/figma-today.png" width="634" height="1360" loading="lazy" alt="Original Figma Today screen with a red baby tee and dark denim outfit, plus Wear today and Swap item buttons."></a>
+              <figcaption>Today screen from my original Figma prototype.</figcaption>
+            </figure>
+          </div>
+        </article>
       </div>
     </section>
 
@@ -144,43 +169,39 @@
       <div class="shell">
         <div class="section-heading outcome-heading">
           <div><p class="eyebrow">Outcome</p><h2>An outfit planner<br>that starts with today.</h2></div>
-          <p>Off the Hanger is being developed as an interactive app prototype. The core idea is a connected experience: choose today's look, make a small change when needed, and organize outfits for the rest of the week.</p>
+          <p>In the finished app, I can open today’s planned outfit, swap a piece, and decide whether the change is just for today or should update the saved outfit. I can also schedule looks in the Planner, add clothing to my Closet, and build and save new outfits.</p>
         </div>
         <div class="screens">
           <article class="screen-card">
             <span class="screen-label">Today</span>
-            <div class="screen-schematic today" role="img" aria-label="Concept schematic for a Today screen showing a featured outfit and a change-item action.">
-              <div class="phone-ui"><div class="ui-top"><span>off the hanger.</span><span class="ui-circle" aria-hidden="true"></span></div><span class="ui-note">TODAY'S LOOK</span><div class="garment-stack"><span class="garment-icon" aria-hidden="true">✳</span><span>your outfit</span></div><div class="ui-pill">Change an item</div></div>
-            </div>
+            <img class="app-screenshot" src="images/app-today.png" width="1020" height="1528" loading="lazy" alt="Today showing the Rec Club outfit and the prompt to tap a piece to swap">
             <h3>Start with the outfit.</h3>
             <p>See a look for the day without searching through the entire closet first.</p>
           </article>
           <article class="screen-card">
-            <span class="screen-label">Week</span>
-            <div class="screen-schematic week" role="img" aria-label="Concept schematic for a weekly planning screen with a grid of days and saved outfit thumbnails.">
-              <div class="phone-ui"><div class="ui-top"><span>the week</span><span>↗</span></div><span class="ui-note">PLAN AHEAD</span><div class="day-grid"><span>M</span><span>T</span><span>W</span><span>T</span><span>F</span><i>✳</i><i>◆</i><i>✳</i><i>+</i><i>◆</i></div><div class="ui-pill">Saved looks</div></div>
-            </div>
-            <h3>See the week at a glance.</h3>
-            <p>Use visible looks to recognize, compare, and plan outfits ahead of time.</p>
+            <span class="screen-label">Planner</span>
+            <img class="app-screenshot" src="images/app-planner.png" width="932" height="1544" loading="lazy" alt="Planner in Week view showing scheduled outfits with thumbnails">
+            <h3>Plan outfits ahead.</h3>
+            <p>Switch between day, week, and month views to see when looks are scheduled.</p>
           </article>
           <article class="screen-card">
             <span class="screen-label">Closet</span>
-            <div class="screen-schematic closet" role="img" aria-label="Concept schematic for a digital closet with six clothing item tiles.">
-              <div class="phone-ui"><div class="ui-top"><span>your closet</span><span>⌕</span></div><span class="ui-note">YOUR PIECES</span><div class="closet-grid"><i>✦</i><i>✳</i><i>◆</i><i>✳</i><i>✦</i><i>◆</i></div><div class="ui-pill">Build a look</div></div>
-            </div>
+            <img class="app-screenshot" src="images/app-closet.png" width="932" height="1540" loading="lazy" alt="Closet showing clothing categories and two tops">
             <h3>Keep your pieces organized.</h3>
-            <p>Browse clothing items and saved looks as part of the same planning process.</p>
+            <p>Add clothing, search by name, or filter by category. Use Create to put pieces together and Saved to revisit finished looks.</p>
+          </article>
+          <article class="screen-card">
+            <span class="screen-label">Closet Search</span>
+            <img class="app-screenshot" src="images/app-closet-search.png" width="962" height="1542" loading="lazy" alt="Closet search for fry showing Banana Frye Campus boots">
+            <h3>Find a specific piece.</h3>
+            <p>Search by name to find a piece like the Frye boots shown here.</p>
           </article>
         </div>
-        <p class="schematic-note">These illustrations explain the three-screen structure; they are not screenshots of the final prototype. Final Figma screenshots and a public demo link should be added here before the presentation.</p>
         <div class="flow-panel">
-          <div><p class="eyebrow">Primary interaction</p><h3>Keep the outfit. Change the one thing that doesn't work.</h3></div>
-          <div class="flow-steps" aria-label="Intended item change interaction"><span>View today's look</span><b aria-hidden="true">→</b><span>Select an item</span><b aria-hidden="true">→</b><span>Browse alternatives</span><b aria-hidden="true">→</b><span>Keep the new look</span></div>
+          <div><p class="eyebrow">Primary interaction</p><h3>Keep the outfit. Mix &amp; match.</h3></div>
+          <div class="flow-steps" aria-label="Live Swap interaction"><span>Open Live Swap</span><b aria-hidden="true">→</b><span>Try another piece</span><b aria-hidden="true">→</b><span>Name the new look</span><b aria-hidden="true">→</b><span>Save for today or update the saved outfit</span></div>
         </div>
-        <div class="prototype-panel">
-          <div><span class="prototype-status">Prototype access</span><h3>Interactive Figma prototype</h3><p>The project outcome is an interactive app design. The public prototype URL has not been added to this case study yet.</p></div>
-          <a class="button button-outline" href="#next-steps">What's needed to finish <span aria-hidden="true">↗</span></a>
-        </div>
+        <img class="outcome-fashion-strip" src="images/outcome-fashion-strip.jpg" width="1800" height="600" alt="" loading="lazy">
       </div>
     </section>
 
@@ -197,8 +218,8 @@
 
     <section id="next-steps" class="section next-steps">
       <div class="shell final-grid">
-        <div><p class="eyebrow">Before the final presentation</p><h2>Make the work<br>visible.</h2></div>
-        <div><p>To complete the case study, replace the illustrative screen diagrams with screenshots of the latest Today, Week, Closet, and item-change screens, then connect the published Figma prototype. Those two additions will let someone see and try the actual outcome.</p><a class="button button-dark" href="#outcome">Return to the outcome <span aria-hidden="true">↗</span></a></div>
+        <div><p class="eyebrow">Try the finished app</p><h2>Plan your<br>next outfit.</h2></div>
+        <div><p>Start with a look in Today or pick a date in the Planner to schedule an outfit.</p><a class="button button-dark" href="https://ella-smiddy.github.io/off-the-hanger/">Launch the App <span aria-hidden="true">↗</span></a></div>
       </div>
     </section>
   </main>
@@ -207,7 +228,7 @@
       <div><a class="brand" href="#top">OFF THE HANGER<span class="brand-dot">.</span></a><p>Design case study · DESN 374 · 2026</p><p>Research, design, and writing by Ella Smiddy.</p></div>
       <div><h2>Sources and credits</h2><p>Research references: <a href="https://www.acloset.app/" target="_blank" rel="noopener noreferrer">Acloset</a>, <a href="https://whering.co.uk/faq/plan-outfit-in-planner" target="_blank" rel="noopener noreferrer">Whering</a>, and <a href="https://www.nngroup.com/articles/recognition-and-recall/" target="_blank" rel="noopener noreferrer">Nielsen Norman Group</a>. Competitor imagery within research materials is shown for analysis, not presented as my original interface design. Moodboard and research artifacts come from my project workspace; original third-party assets within the moodboard should be credited individually in the final version.</p><p><a href="https://github.com/ella-smiddy/github-startup" target="_blank" rel="noopener noreferrer">Project repository ↗</a></p></div>
     </div>
-    <div class="shell footer-bottom"><span>Off the Hanger — design case study</span><a href="#top">Back to top ↑</a></div>
+    <div class="shell footer-bottom"><span>Off the Hanger · design case study</span><a href="#top">Back to top ↑</a></div>
   </footer>
 </body>
 </html>

@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1448 1086" role="img" aria-labelledby="title desc">
+  <title id="title">Plan the week ahead</title>
+  <desc id="desc">Whering documents scheduling from its Planner and wardrobe. Off the Hanger puts Planner in the main navigation and offers day, week, and month views.</desc>
+  <style>
+    text{font-family:Arial,sans-serif;fill:#4b152d}
+    .title{font-size:76px;font-weight:900;font-style:italic}
+    .subtitle{font-size:36px;font-style:italic}
+    .label{font-size:25px;font-weight:800}
+    .heading{font-size:29px;font-weight:800}
+    .copy{font-size:27px}
+    .small{font-size:24px}
+  </style>
+  <rect width="1448" height="1086" fill="#fffdf9"/>
+  <rect y="78" width="1448" height="930" fill="#fbf6f0"/>
+  <text class="title" x="61" y="191">PLAN THE WEEK AHEAD.</text>
+  <text class="subtitle" x="65" y="252">What can my outfit planner learn from Whering?</text>
+  <g transform="translate(1260 136)" fill="none" stroke="#4b152d" stroke-width="5" stroke-linecap="round">
+    <rect x="0" y="14" width="115" height="101" rx="13"/>
+    <path d="M0 44h115M28 0v28M87 0v28M30 68h13m27 0h13M30 91h13m27 0h13"/>
+  </g>
+  <path d="M489 331v415m467-415v415M61 772h1326M61 920h1326" stroke="#d9c8cb" stroke-width="2"/>
+  <rect x="61" y="329" width="408" height="61" rx="30" fill="#eeb8d0"/>
+  <rect x="517" y="329" width="412" height="61" rx="30" fill="#e4ecb9"/>
+  <rect x="982" y="329" width="405" height="61" rx="30" fill="#eeb8d0"/>
+  <text class="label" x="83" y="368">WHAT WHERING DOCUMENTS</text>
+  <text class="label" x="539" y="368">QUESTIONS TO TEST</text>
+  <text class="label" x="1004" y="368">MY DESIGN DIRECTION</text>
+  <text class="heading" x="67" y="456">Start from the calendar</text>
+  <text class="copy" x="67" y="498">Pick a date in Planner,</text>
+  <text class="copy" x="67" y="534">then choose an outfit.</text>
+  <text class="heading" x="67" y="622">Start from the wardrobe</text>
+  <text class="copy" x="67" y="664">Open an outfit and add it</text>
+  <text class="copy" x="67" y="700">to the calendar.</text>
+  <text class="copy" x="526" y="456">Can someone find where</text>
+  <text class="copy" x="526" y="492">to plan an outfit?</text>
+  <text class="copy" x="526" y="560">Can they tell which dates</text>
+  <text class="copy" x="526" y="596">already have a look?</text>
+  <text class="copy" x="526" y="664">Can they move a look to</text>
+  <text class="copy" x="526" y="700">another day easily?</text>
+  <text class="heading" x="990" y="456">Keep Planner visible</text>
+  <text class="copy" x="990" y="498">Put it in the main navigation.</text>
+  <text class="heading" x="990" y="576">Make plans easy to scan</text>
+  <text class="copy" x="990" y="618">Offer day, week, and month</text>
+  <text class="copy" x="990" y="654">views with outfit previews.</text>
+  <text class="label" x="66" y="852">OFF THE HANGER</text>
+  <g fill="#fffdf9" stroke="#d9c8cb" stroke-width="2">
+    <rect x="325" y="805" width="205" height="77" rx="15"/>
+    <rect x="588" y="805" width="205" height="77" rx="15"/>
+    <rect x="851" y="805" width="236" height="77" rx="15"/>
+    <rect x="1145" y="805" width="242" height="77" rx="15"/>
+  </g>
+  <text class="label" y="852"><tspan x="375">PLANNER</tspan><tspan x="544">→</tspan><tspan x="608">CHOOSE A DATE</tspan><tspan x="807">→</tspan><tspan x="873">PICK AN OUTFIT</tspan><tspan x="1101">→</tspan><tspan x="1168">SEE IT PLANNED</tspan></text>
+  <text class="small" x="65" y="963">Source · Whering’s official Planner guide</text>
+</svg>
